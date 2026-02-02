@@ -1,5 +1,6 @@
 function Footer() {
-  return <p>All rights reserved</p>;
+  return <p>All rights reserved</p>
+  
 }
 
 export default Footer;
